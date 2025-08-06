@@ -1,0 +1,57 @@
+.one{
+    margin-left: 450px;
+    text-shadow: 2px 3px 5px black;
+    color: rgb(205, 222, 238);
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two{
+    margin-left: 460px;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    color:rgb(227, 231, 231);
+    text-shadow: 2px 3px 5px black;
+}
+hr{
+    color: rgb(153, 167, 180);
+}
+.a{
+    border-left: 2px solid rgb(153, 167, 180);
+    height: 260px;
+    margin-left: 340px;
+}
+.abc{
+    margin-left: -340px;
+    font-family: Arial;
+    font-size: 36px;
+    color:rgb(227, 231, 231);
+    text-shadow: 2px 3px 5px black;
+}
+.three{
+    margin-left: -320px;
+    margin-top: -20px;
+    font-size: 39px;
+    color: rgb(205, 222, 238);
+    text-shadow: 2px 3px 5px rgb(35, 32, 32);
+}
+.b{
+    border-left: 2px solid rgb(153, 167, 180);
+    height: 260px;
+    margin-left: 400px;
+}
+.pre{
+    margin-left: -400px;
+    margin-top: -190px;
+}
+.prea{
+    margin-left: 410px;
+    margin-top: -265px;
+}
+.fus{
+    margin-left: 70px;
+    word-spacing: 7px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(71, 70, 70);
+    text-shadow: 0px 0px 3px gray , 0px 0px 3px  rgb(205, 222, 238); 
+
+}
